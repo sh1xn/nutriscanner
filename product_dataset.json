@@ -1,0 +1,92 @@
+{
+  "products": [
+    {
+      "id": "bread",
+      "name": "Brown Bread",
+      "brand": "Elite",
+      "category": "Bakery",
+      "images": {
+        "front": "dataset/products/bread/front.png",
+        "back": "dataset/products/bread/back.png",
+        "nutrition": "dataset/products/bread/nutrition.jpg"
+      }
+    },
+    {
+      "id": "daburhoney",
+      "name": "Honey",
+      "brand": "Dabur",
+      "category": "Sweeteners",
+      "images": {
+        "front": "dataset/products/daburhoney/front.png",
+        "back": "dataset/products/daburhoney/back.png",
+        "nutrition": "dataset/products/daburhoney/nutrition.jpg"
+      }
+    },
+    {
+      "id": "datepowder",
+      "name": "Date Powder",
+      "brand": "Slurrp Farm",
+      "category": "Sweeteners",
+      "images": {
+        "front": "dataset/products/datepowder/front.png",
+        "back": "dataset/products/datepowder/back.png",
+        "nutrition": "dataset/products/datepowder/nutrition.jpg"
+      }
+    },
+    {
+      "id": "ghee",
+      "name": "Pure Cow Ghee",
+      "brand": "Nambisan's",
+      "category": "Ghee & Oils",
+      "images": {
+        "front": "dataset/products/ghee/front.png",
+        "back": "dataset/products/ghee/back.png",
+        "nutrition": "dataset/products/ghee/nutrition.jpg"
+      }
+    },
+    {
+      "id": "jaggerypowder",
+      "name": "Jaggery Powder",
+      "brand": "Sunpure",
+      "category": "Sweeteners",
+      "images": {
+        "front": "dataset/products/jaggerypowder/front.png",
+        "back": "dataset/products/jaggerypowder/back.png",
+        "nutrition": "dataset/products/jaggerypowder/nutrition.jpg"
+      }
+    },
+    {
+      "id": "milkymistcurd",
+      "name": "Curd",
+      "brand": "Milky Mist",
+      "category": "Dairy",
+      "images": {
+        "front": "dataset/products/milkymistcurd/front.png",
+        "back": "dataset/products/milkymistcurd/back.png",
+        "nutrition": "dataset/products/milkymistcurd/nutrition.jpg"
+      }
+    },
+    {
+      "id": "nutella",
+      "name": "Hazelnut Spread",
+      "brand": "Nutella",
+      "category": "Spreads",
+      "images": {
+        "front": "dataset/products/nutella/front.png",
+        "back": "dataset/products/nutella/back.png",
+        "nutrition": "dataset/products/nutella/nutrition.jpg"
+      }
+    },
+    {
+      "id": "peanutbutter",
+      "name": "Creamy Peanut Butter",
+      "brand": "Veeba",
+      "category": "Spreads",
+      "images": {
+        "front": "dataset/products/peanutbutter/front.png",
+        "back": "dataset/products/peanutbutter/back.png",
+        "nutrition": "dataset/products/peanutbutter/nutrition.jpg"
+      }
+    }
+  ]
+}
